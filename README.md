@@ -5,7 +5,7 @@ Desenvolvedor front-end formado em Ciência da Computação (UFMT). Gosto de tra
 **Stack:** React · Vue.js · TypeScript · Tailwind CSS · Go · Flutter · Figma
 
 ### Projetos em destaque
-- **[Cartão Fidelidade](https://github.com/Serginww/front-cartao-fidelidade-):** sistema de fidelidade para barbearia, com front em TypeScript e API em Go
+- **Cartão Fidelidade** *(privado, freela)*: sistema de cartão fidelidade digital para uma barbearia, com front em TypeScript e API em Go
 - **[InterUFMT](https://github.com/Serginww/UFMT-INTERUF):** app oficial dos jogos InterUFMT em Flutter, publicado na App Store
 - **Kretos Lab** *(privado)*: plataforma de controle tecnológico do concreto, do protótipo ao MVP, com React e Tailwind CSS
 
