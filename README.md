@@ -1,4 +1,4 @@
-## Oi, eu sou o Sergio 👋
+## Oi, eu sou o Sergio 
 
 Desenvolvedor front-end formado em Ciência da Computação (UFMT). Gosto de trabalhar onde design e código se encontram: transformar um layout do Figma em uma interface fluida, acessível e caprichada nos detalhes. Também desenvolvo serviços back-end em Go.
 
